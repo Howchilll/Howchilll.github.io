@@ -1,0 +1,34 @@
+<!doctype html>
+<html data-static="1" lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XLuaMore · Haocheng Luo</title>
+    <link rel="icon" href="data:," />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("how-portfolio-theme");
+          document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+          var l = localStorage.getItem("how-portfolio-lang");
+          document.documentElement.setAttribute("lang", l === "zh" ? "zh-CN" : "en");
+          // public pages use the modern "showcase" look (set before first paint; the CMS keeps the theme)
+          if (!/^\/admin(\/|$)/.test(location.pathname)) document.documentElement.setAttribute("data-site", "showcase");
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BtIvvZ2x.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--M76yu_i.css">
+      <meta name="description" content="A small XLua extension that binds Lua functions to C# delegates from attributes and generates the configuration for you.">
+    <meta property="og:title" content="XLuaMore · Haocheng Luo">
+    <meta property="og:description" content="A small XLua extension that binds Lua functions to C# delegates from attributes and generates the configuration for you.">
+    <meta property="og:url" content="https://howchilll.github.io/projects/xluamore">
+    <meta property="og:type" content="website">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This site needs JavaScript to load its content.</noscript>
+  </body>
+</html>
